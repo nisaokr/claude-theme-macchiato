@@ -4,6 +4,8 @@ A soft dark color theme for the Claude desktop app, built on the Macchiato flavo
 
 > This is an unofficial, community theme. It is not affiliated with or endorsed by the Catppuccin project.
 
+![A reply in the Claude desktop app with the Macchiato theme: a mauve heading, bright body text, a bulleted list and a highlighted TypeScript code block](assets/screenshot.png)
+
 ## What it changes
 
 - Dark surfaces in Macchiato tones: `mantle` for the page, `base` for cards and panels.
