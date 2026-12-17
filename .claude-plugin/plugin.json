@@ -1,0 +1,8 @@
+{
+  "name": "macchiato-theme",
+  "version": "0.1.0",
+  "description": "A soft dark Macchiato color theme for the Claude desktop app",
+  "author": { "name": "nisaokr" },
+  "license": "MIT",
+  "repository": "https://github.com/nisaokr/claude-theme-macchiato"
+}

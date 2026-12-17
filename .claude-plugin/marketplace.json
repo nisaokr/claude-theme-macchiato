@@ -1,0 +1,6 @@
+{
+  "name": "macchiato-theme",
+  "owner": { "name": "nisaokr" },
+  "description": "A soft dark Macchiato color theme for the Claude desktop app",
+  "plugins": [{ "name": "macchiato-theme", "source": "./" }]
+}
