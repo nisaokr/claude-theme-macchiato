@@ -17,6 +17,10 @@ A soft dark color theme for the Claude desktop app, built on the Macchiato flavo
 
 The theme is dark only, so the app shows in dark mode while it is on. It draws in the desktop and mobile apps; the terminal keeps its own colors.
 
+## Palette
+
+![The theme's colors: mauve, lavender, red, green, yellow and peach accents, and the mantle, base, surface 0 and text colors, each with its hex code and where it is used](assets/palette.svg)
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
